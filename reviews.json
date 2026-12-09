@@ -1,8 +1,8 @@
 {
   "source": "google-places",
   "placeId": "ChIJ4yhtivVLyUwRNKlYhUbzbE8",
-  "rating": 5,
-  "count": 21,
+  "rating": null,
+  "count": null,
   "listingUrl": "https://maps.google.com/?cid=5723216710691498292&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "reviewUrl": "https://search.google.com/local/writereview?placeid=ChIJ4yhtivVLyUwRNKlYhUbzbE8",
   "reviews": [
@@ -169,5 +169,5 @@
       "timeApprox": true
     }
   ],
-  "updated": "2026-12-05T17:00:38.829Z"
+  "updated": "2026-12-09T17:00:39.766Z"
 }
